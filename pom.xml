@@ -24,7 +24,7 @@
         <module>tj-promotion</module>
         <module>tj-data</module>
         <module>tj-remark</module>
-        <module>tj-promotion</module>
+
     </modules>
     <packaging>pom</packaging>
 
@@ -42,7 +42,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <tjxt.version>1.0</tjxt.version>
-        <org.projectlombok.version>1.18.20</org.projectlombok.version>
+        <org.projectlombok.version>1.18.30</org.projectlombok.version>
         <spring-cloud.version>2021.0.3</spring-cloud.version>
         <spring-cloud-alibaba.version>2021.0.1.0</spring-cloud-alibaba.version>
         <mybatis-plus.version>3.4.3</mybatis-plus.version>
@@ -60,6 +60,7 @@
         <tencent.sdk.vod.version>2.1.5</tencent.sdk.vod.version>
         <xxl-job-version>2.3.1</xxl-job-version>
         <seata-version>1.5.1</seata-version>
+        <aspectj.version>1.9.7</aspectj.version>
     </properties>
     <!-- 对依赖包进行管理 -->
     <dependencyManagement>
